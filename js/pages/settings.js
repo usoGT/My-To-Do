@@ -155,6 +155,7 @@ function view(state) {
           <dt>İçerik</dt><dd>${state.courses.length} ders · ${state.tasks.length} görev · ${state.routines.length} rutin · ${state.courseNotes.length} not</dd>
         </dl>
         <p class="xsmall muted" style="margin-top: var(--space-3)">My to do sadece HTML, CSS ve JavaScript ile yazıldı. Hesap açmazsan verilerin sadece bu cihazda kalır; hesapla yalnızca senin hesabına eşitlenir.</p>
+        <p class="built-by">// built by <b>Üso</b></p>
       </section>
 
       <section class="card" aria-labelledby="set-data">

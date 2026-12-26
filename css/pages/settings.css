@@ -8,3 +8,5 @@
 .about-list { display: grid; grid-template-columns: 120px 1fr; gap: var(--space-2) var(--space-4); margin: 0; }
 .about-list dt { color: var(--text-muted); }
 .about-list dd { margin: 0; }
+.built-by { margin-top: var(--space-3); font-family: var(--font-mono); font-size: var(--text-xs); color: var(--text-muted); }
+.built-by b { color: var(--text); font-weight: 600; }
